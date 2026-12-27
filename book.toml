@@ -1,0 +1,15 @@
+[book]
+title = "کتاب ساده تاریخ فلسفه"
+authors = ["esmaeelE"]
+description = "مروری ساده بر تاریخ فلسفه، از پیشاسقراطی‌ها تا موضوعات معاصر."
+language = "fa"
+text-direction = "rtl"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "rust"
+preferred-dark-theme = "navy"
+additional-css = ["theme/custom.css"]

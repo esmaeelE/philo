@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap');
+
+:root {
+  --content-max-width: 820px;
+}
+
+html {
+  font-family: "Vazirmatn", "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: clamp(1.6rem, 1.45rem + 0.35vw, 1.85rem);
+  line-height: 1.9;
+  letter-spacing: 0;
+  text-rendering: optimizeLegibility;
+}
+
+.content main {
+  padding-top: 2.4rem;
+  padding-bottom: 3rem;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+  line-height: 1.4;
+  text-wrap: pretty;
+  scroll-margin-top: 2rem;
+}
+
+h1 {
+  margin-top: 1.2rem;
+  margin-bottom: 1.6rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--table-border-color);
+}
+
+h2 {
+  margin-top: 2.6rem;
+  margin-bottom: 0.8rem;
+}
+
+h3 {
+  margin-top: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin: 0 0 1.1em 0;
+}
+
+ul, ol {
+  margin: 0.4rem 0 1.2rem;
+  padding-inline-start: 1.6em;
+}
+
+li {
+  margin: 0.35em 0;
+}
+
+li > p {
+  margin-bottom: 0.5em;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--table-border-color);
+  margin: 2.2rem 0;
+}
+
+blockquote {
+  border-inline-start: 4px solid var(--quote-border);
+  border-inline-end: 0;
+  padding: 0.5rem 1rem;
+  margin: 1.2rem 0;
+  color: var(--fg);
+  background: color-mix(in srgb, var(--quote-border) 8%, transparent);
+  border-radius: 0 4px 4px 0;
+}
+
+/* Index chapter links */
+.content main h2 a,
+.content main h3 a {
+  text-decoration: none;
+}
+
+.content main h2 a:hover,
+.content main h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Content images (cover + chapter illustrations) */
+.content main img {
+  display: block;
+  width: min(640px, 100%);
+  height: auto;
+  margin: 1rem auto 2rem;
+  border: 1px solid var(--table-border-color);
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Hero image (first image after page title) */
+.content main h1 + p > img:only-child {
+  width: min(760px, 100%);
+  margin-top: 0.5rem;
+}
+
+/* Comfortable reading width for paragraphs/lists */
+.content main p,
+.content main li {
+  line-height: 1.95;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  .content main {
+    padding-top: 1.6rem;
+  }
+
+  .content main img {
+    margin: 0.8rem auto 1.4rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  }
+}
